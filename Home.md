@@ -14,9 +14,13 @@ He concluido la fase 0 a dos años y medio del comienzo. Con un poco de retraso 
 de siempre pero me permito un _spark_ de felicidad ya que tengo tipeadas:
 
 MC     90 páginas
+
 FT1    126 páginas
+
 FT2    117 páginas
+
 FT3    139 páginas
+
 total : 472 páginas
 
 y esto es un número considerable pensando que es casi todo ecuación en $\LaTeX$. Lo malo es que
