@@ -1,4 +1,4 @@
-Welcome to the curso_basico_fisica_teorica wiki!
+## Bienvenidos a la Wiki del Curso de Física Teórica
 
 Actualmente estamos en la fase 0 del proyecto. Esto es, transcribir 
 las notas para final que son de por sí sintéticas con el objeto de
@@ -17,12 +17,17 @@ tipeadas:
 MC     90 páginas
 
 FT1    126 páginas
+
 FT2    117 páginas
+
 FT3    139 páginas
+
 total : 472 páginas
 
-y esto es un número considerable pensando que es casi todo ecuación en `$\LaTeX$`. Lo malo es que
+y esto es un número considerable pensando que es casi todo ecuación en _LaTeX_. Lo malo es que
 todavía es inútil como está. 
-Ahora se inicia la **fase 1**: transcribir las carpetas originales --aquello que tenga sentido-- en
-los intersticios de las notas.
+Ahora se inicia la **fase 1**: transcribir las carpetas originales, por supuesto aquello que tenga
+sentido en los intersticios de lo tipeado. El cambio más drástico es que ahora habiéndose realizado
+ya el trabajo más de mula en cuanto a tipeo sobreviene uno más especializado; hay que empezar a 
+pensar un poco.
 
