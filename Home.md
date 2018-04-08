@@ -9,7 +9,7 @@ o vectorizados pero de baja complejidad (no voy a estar más de
 Las cosas importantes en notas o en el texto escritas más o menos;
 ya habrá tiempo de pulir la prosa.
 
-## 8-4-2018 : 
+### 8-4-2018 : 
 He concluido la fase 0 a dos años y medio del comienzo. Con un poco de retraso debio a las razones
 de siempre pero me permito un _spark_ de felicidad ya que tengo tipeadas:
 
