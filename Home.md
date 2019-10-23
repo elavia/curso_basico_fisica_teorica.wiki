@@ -9,6 +9,23 @@ o vectorizados pero de baja complejidad (no voy a estar más de
 Las cosas importantes en notas o en el texto escritas más o menos;
 ya habrá tiempo de pulir la prosa.
 
+### 23-10-2019 :
+Finalizada la transcripción de la carpeta de mecánica clásica, antes de que se cumpla
+un año más del arranque del proyecto. Así que podemos decir que la cosa avanza.
+Trataré de actualizar más los avances intermedios porque es mucha la gente que me
+cruza por la calle y me pregunta sobre el estado del curso y cuándo verá la luz.
+Estamos en : 
+
+MC     278 páginas
+
+FT1    126 páginas
+
+FT2    117 páginas
+
+FT3    139 páginas
+
+total : 660 páginas
+
 ### 8-4-2018 : 
 He concluido la **fase 0** a dos años y medio del comienzo. Con un poco de retraso 
 debido a las razones de siempre pero me permito un _spark_ de felicidad ya que tengo
