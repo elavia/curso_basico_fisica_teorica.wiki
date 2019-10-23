@@ -16,7 +16,7 @@ Trataré de actualizar más los avances intermedios porque es mucha la gente que
 cruza por la calle y me pregunta sobre el estado del curso y cuándo verá la luz.
 Estamos en : 
 
-MC     278 páginas
+MC     280 páginas
 
 FT1    126 páginas
 
@@ -24,7 +24,7 @@ FT2    117 páginas
 
 FT3    139 páginas
 
-total : 660 páginas
+total : 662 páginas
 
 ### 8-4-2018 : 
 He concluido la **fase 0** a dos años y medio del comienzo. Con un poco de retraso 
