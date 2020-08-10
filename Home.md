@@ -1,13 +1,30 @@
 ## Bienvenidos a la Wiki del Curso de Física Teórica
 
-Actualmente estamos en la fase 0 del proyecto. Esto es, transcribir 
-las notas para final que son de por sí sintéticas con el objeto de
-tener una estructura de alambre mínima sobre la cual sustentarse.
-Todo es veloz y sucio en esta fase, los dibujos serán escaneados
-o vectorizados pero de baja complejidad (no voy a estar más de
-5' dibujando --por ahora--).
+Actualmente estamos en la fase 1 del proyecto. 
+La fase 1 implica transcribir las carpetas con las notas originales de los
+cursos. Los dibujos incorporados son escaneos de los que existen en aquellas.
+En una fase superior serán reemplazados por versiones vectoriales apropiadas.
+
+La fase 0 fue transcribir las notas para final, que son de por sí sintéticas,
+cuyo objeto fue tener una estructura de alambre mínima sobre la cual sustentarse.
+Todo fue veloz y sucio en esta fase, los dibujos serán escaneados o vectorizados
+pero de baja complejidad (no voy a estar más de 5' dibujando --por ahora--).
 Las cosas importantes en notas o en el texto escritas más o menos;
 ya habrá tiempo de pulir la prosa.
+
+### 10-8-2020 :
+Finalizada la transcripción de la carpeta de física teórica 1.
+Estamos en : 
+
+MC     280 páginas
+
+FT1    293 páginas
+
+FT2    117 páginas
+
+FT3    139 páginas
+
+total : 829 páginas
 
 ### 23-10-2019 :
 Finalizada la transcripción de la carpeta de mecánica clásica, antes de que se cumpla
