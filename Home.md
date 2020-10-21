@@ -12,6 +12,21 @@ pero de baja complejidad (no voy a estar más de 5' dibujando --por ahora--).
 Las cosas importantes en notas o en el texto escritas más o menos;
 ya habrá tiempo de pulir la prosa.
 
+
+### 21-10-2020 :
+Finalizada la transcripción de la carpeta de física teórica 2.
+Estamos en : 
+
+MC     280 páginas
+
+FT1    293 páginas
+
+FT2    225 páginas
+
+FT3    139 páginas
+
+total : 937 páginas
+
 ### 10-8-2020 :
 Finalizada la transcripción de la carpeta de física teórica 1.
 Estamos en : 
