@@ -12,6 +12,22 @@ pero de baja complejidad (no voy a estar más de 5' dibujando --por ahora--).
 Las cosas importantes en notas o en el texto escritas más o menos;
 ya habrá tiempo de pulir la prosa.
 
+### 7-07-2021 :
+Finalizada la transcripción de la carpeta de física teórica 3. Esto concluye la
+**fase 1** a seis años del arranque. Antes de comenzar la fase siguiente, que es
+la primera donde hay que realmente *trabajar duro* voy a sentarme a contemplar
+esta hermosa maraña de $\LaTeX$ y pensar cómo seguir. Estamos en :
+
+MC     280 páginas
+
+FT1    293 páginas
+
+FT2    225 páginas
+
+FT3    265 páginas
+
+total : 1063 páginas
+
 
 ### 21-10-2020 :
 Finalizada la transcripción de la carpeta de física teórica 2.
