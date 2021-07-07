@@ -16,7 +16,7 @@ ya habrá tiempo de pulir la prosa.
 Finalizada la transcripción de la carpeta de física teórica 3. Esto concluye la
 **fase 1** a seis años del arranque. Antes de comenzar la fase siguiente, que es
 la primera donde hay que realmente *trabajar duro* voy a sentarme a contemplar
-esta hermosa maraña de $$\LaTeX$$ y pensar cómo seguir. Estamos en :
+esta hermosa maraña de `LaTeX` y pensar cómo seguir. Estamos en :
 
 MC     280 páginas
 
